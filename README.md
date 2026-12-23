@@ -13,6 +13,6 @@ detritus list [--app NAME]         # every item: its size and whether it can go
 detritus clean [--dry-run] [--yes] # delete what can go safely (asks first)
 ```
 
-Each command takes `--json`. Update with `brew upgrade detritus`.
+Each command takes `--json`. `det` is the same tool, shorter to type: `det scan`. Update with `brew upgrade detritus`.
 
 The formula is updated by each Detritus release; changes made here by hand are overwritten.
