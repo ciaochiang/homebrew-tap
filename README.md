@@ -9,7 +9,7 @@ never your code, never what you keep in the app, never what an app is using.
 
 ```sh
 detritus scan                      # how much can go safely, by app
-detritus list [--app NAME]         # every item: its size and whether it can go
+detritus list [--app NAME]         # every item, what can go safely first
 detritus clean [--dry-run] [--yes] # delete what can go safely (asks first)
 ```
 
