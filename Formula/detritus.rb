@@ -4,8 +4,8 @@
 class Detritus < Formula
   desc "Frees up space developer tools leave behind, with the Detritus app's rules"
   homepage "https://detritusapp.com"
-  url "https://github.com/ciaochiang/detritus-releases/releases/download/v0.5.0/detritus-0.5.0.tar.gz"
-  sha256 "e4baf96b61ebac62c2e06f8d5522b729f52c5b795bd99c21b296750a9229d850"
+  url "https://github.com/ciaochiang/detritus-releases/releases/download/v0.6.0/detritus-0.6.0.tar.gz"
+  sha256 "a32d435a7d3eea72cd1b2f6b0e08d573288b40c16dcaf9b91b76c575bbbf3dc3"
 
   depends_on macos: :sequoia
 
